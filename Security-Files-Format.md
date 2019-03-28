@@ -18,7 +18,7 @@ NovaBD/DB/_DB_Name_/**Security**
 * ...
 
 
-## **user.txt**
+## **users.txt**
 * _User_Name_, _Password_, _security_profile_;
 * user1, 1234, admin;
 * user2, 4321, security_profile_1;
