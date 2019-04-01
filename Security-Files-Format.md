@@ -12,9 +12,9 @@ NovaBD/DB/_DB_Name_/**Security**
 
 ## **_security_profile_name_.txt**
 * _Privilege_Name_, _table_name_;
-* Delete, Table1;
-* Delete, Table2;
-* Insert, Table1;
+* DELETE, Table1;
+* DELETE, Table2;
+* INSERT, Table1;
 * ...
 
 
